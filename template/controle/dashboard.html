@@ -1,0 +1,112 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Nenem Auto Peças</title>
+    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+</head>
+<body>
+    <!-- Barra Superior -->
+    <header class="topbar">
+        <div class="logo">
+            <img src="{% static 'img/logo_sistemanenem.jpg' %}" alt="Nenem Auto Peças" class="logo-img">
+            <span>Auto Peças - Sistema de Controle</span>
+        </div>
+        <nav class="top-menu">
+            <a href="#" class="active">Início</a>
+            <a href="#">Relatórios</a>
+            <a href="#">Configurações</a>
+        </nav>
+        <div class="search-box">
+            <input type="text" placeholder="Pesquisar...">
+            <button>🔍</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h3>Setores</h3>
+            <a href="#" class="active"> Dashboard</a>
+            <a href="{% url 'estoque' %}"> Estoque</a>
+            <a href="#"> Compras</a>
+            <a href="#"> Vendas</a>
+            <a href="#"> Recebimento</a>
+            <a href="{% url 'financeiro' %}"> Financeiro</a>
+            <a href="#"> Fiscal</a>
+            <a href="#"> Recursos Humanos</a>
+            <a href="#"> Oficina</a>
+            <a href="#"> Relatórios</a>
+            <a href="#"> Usuários & Acessos</a>
+            <a href="#" class="logout"> Sair</a>
+        </aside>
+
+        <!-- Conteúdo principal -->
+        <main class="main-content">
+            <h1>Bem-vindo(a) à Nenem Auto Peças</h1>
+
+            <!-- Cards -->
+            <section class="cards">
+                <div class="card blue">
+                    <h3>Estoque</h3>
+                    <p class="number">1245 Peças</p>
+                    <p class="icon"></p>
+                </div>
+                <div class="card cyan">
+                    <h3>Vendas</h3>
+                    <p class="number">89 Hoje</p>
+                </div>
+                <div class="card darkblue">
+                    <h3>Compras</h3>
+                    <p class="number">15 Pendentes</p>
+                </div>
+                <div class="card gray">
+                    <h3>Financeiro</h3>
+                    <p class="number">R$ 12.450</p>
+                </div>
+            </section>
+
+            <!-- Tabela -->
+            <section class="table-section">
+                <h2>Últimas Vendas</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Cliente</th>
+                            <th>Produto</th>
+                            <th>Valor</th>
+                            <th>Data</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#001</td>
+                            <td>Maria</td>
+                            <td>Pneu Aro 16</td>
+                            <td>R$ 480,00</td>
+                            <td>05/11/2025</td>
+                        </tr>
+                        <tr>
+                            <td>#002</td>
+                            <td>João</td>
+                            <td>Óleo 5W30</td>
+                            <td>R$ 75,00</td>
+                            <td>05/11/2025</td>
+                        </tr>
+                        <tr>
+                            <td>#003</td>
+                            <td>Pedro</td>
+                            <td>Bateria Moura</td>
+                            <td>R$ 600,00</td>
+                            <td>04/11/2025</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
